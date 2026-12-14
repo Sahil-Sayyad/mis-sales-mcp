@@ -26,4 +26,4 @@ pip install -r requirements.txt && python seed_db.py && python test_client.py
 **₹0**: SQLite, open-source MCP SDK, runs locally. No cloud or API fees.
 
 ## Demo
-(screenshot/GIF + sample questions and SQL)
+
